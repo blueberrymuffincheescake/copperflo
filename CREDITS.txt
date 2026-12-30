@@ -1,0 +1,2 @@
+Copperflow 0.5.0
+Fonts: Instrument Sans and Martian Mono, both under the SIL Open Font License 1.1 (see fonts/).
